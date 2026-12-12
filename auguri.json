@@ -1,5 +1,503 @@
 {
-  "formato": 1,
-  "aggiornato": "2026-11-25",
-  "auguri": []
+ "formato": 1,
+ "aggiornato": "2026-12-13",
+ "auguri": [
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Gli anni passano, ma tu resti quell{o|a} che chiamo quando la giornata va storta e quando va benissimo. Oggi tocca a me chiamarti, per dirti grazie.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "cit",
+   "testo": "Auguri {nome}! Seneca scriveva che l'amicizia giova sempre: io ne ho la prova da quando ti conosco. Che questo nuovo anno ti restituisca tutto il bene che semini.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "{nome}, un altro giro intorno al sole e ancora non hai imparato a stare ferm{o|a}: per fortuna. Buon compleanno, e che le strade di quest'anno siano larghe e piene di belle soste.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Ti auguro un anno con più tavole lunghe che riunioni, più risate che pensieri e qualche sorpresa di quelle che fanno bene al cuore.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "Auguri {nome}! Oggi alzo il bicchiere per te: per le chiacchiere fino a tardi, per i consigli non richiesti ma giusti e per tutto quello che dobbiamo ancora raccontarci.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "cit",
+   "testo": "Car{o|a} {nome}, Orazio diceva di cogliere l'attimo: oggi l'attimo è tuo, prenditelo tutto. Buon compleanno, con l'affetto di chi c'è sempre.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Non ti auguro una vita senza problemi: ti auguro la tua solita testa dura per risolverli e qualcuno accanto con cui riderci sopra, dopo.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "{nome}, oggi è il tuo giorno e il mondo è un po' più simpatico perché ci sei tu. Tanti auguri, amic{o|a} mi{o|a}!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Abbiamo litigato per i giocattoli, poi per il telecomando, oggi solo per chi offre la cena: segno che siamo cresciuti bene. Ti voglio bene.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "Auguri {nome}! Sei la persona che ricorda le stesse cose che ricordo io, anche quelle che faremmo meglio a dimenticare. Che quest'anno ti porti ricordi nuovi, tutti belli.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "{nome}, tanti auguri! Nessuno mi conosce come te e nessuno, per fortuna, lo racconta in giro. Buon compleanno, compagn{o|a} di strada di tutta una vita.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Ti auguro un anno sereno, con la casa piena delle voci che ami e il tempo per godertele senza fretta.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "fratello",
+   "tags": "cit",
+   "testo": "Auguri {nome}! Un poeta francese di due secoli fa scriveva che un fratello è un amico dato dalla natura: con te la natura ha lavorato proprio bene.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "{nome}, buon compleanno! Siamo cresciuti sotto lo stesso tetto e ancora oggi, quando qualcosa va bene, sei tra i primi a cui voglio dirlo. Che sia un anno da raccontarci a lungo.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "famiglia",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Le famiglie si riconoscono dalle tavole lunghe e dalle voci che si accavallano: la tua è una di quelle voci che non possono mancare. Auguri di cuore.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "famiglia",
+   "tags": "",
+   "testo": "Auguri {nome}! Che questo nuovo anno ti trovi in salute, con la serenità di chi sa di avere intorno persone che gli vogliono bene. Noi ci siamo.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "famiglia",
+   "tags": "",
+   "testo": "{nome}, tanti auguri! Nelle feste di famiglia sei sempre quell{o|a} che rende tutto più facile: oggi la festa è la tua, lasciati coccolare.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "famiglia",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Ti auguro giornate piene di piccole cose buone: un caffè fatto bene, una telefonata attesa, una sera tranquilla con chi ami.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "famiglia",
+   "tags": "cit",
+   "testo": "Auguri {nome}! Virgilio scriveva che ognuno è trascinato dal proprio piacere: che quest'anno il tuo ti porti dove desideri, con noi a fare il tifo.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "nipote",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Ti ho vist{o|a} crescere e ancora mi stupisco di quanto sei divent{ato|ata} in gamba. Che quest'anno ti dia il coraggio di inseguire quello che ti appassiona.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "nipote",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Un abbraccio grande e un consiglio solo: non smettere mai di fare domande, è così che si diventa grandi davvero.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "nipote",
+   "tags": "",
+   "testo": "{nome}, tanti auguri! Che il tuo nuovo anno abbia il passo veloce dei tuoi progetti e la calma dei pomeriggi in famiglia. Siamo fieri di te.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "zio",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Le tue storie a tavola sono un pezzo della nostra famiglia: che quest'anno te ne regali di nuove, da raccontarci con calma.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "zio",
+   "tags": "",
+   "testo": "Auguri {nome}! Da piccoli eri la persona delle sorprese, da grandi sei quella dei consigli giusti. Grazie di esserci sempre: buon compleanno!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "zio",
+   "tags": "",
+   "testo": "{nome}, tanti auguri! Ti auguro un anno sereno e in salute, con la casa piena di nipoti e di risate.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "cugino",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Cugin{o|a} per sangue, complice per scelta: dalle estati da ragazzi a oggi, ogni ricordo con te sa di casa. Auguri!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "cugino",
+   "tags": "",
+   "testo": "Auguri {nome}! Ci vediamo meno di quanto vorremmo, ma ogni volta è come se ci fossimo lasciati ieri. Che quest'anno ci regali più occasioni per stare insieme.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "cugino",
+   "tags": "",
+   "testo": "{nome}, tanti auguri di cuore! Che il nuovo anno ti porti salute, un lavoro che ti soddisfa e tempo libero da goderti senza sensi di colpa.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "cognato",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Sei entrat{o|a} in famiglia e l'hai resa più allegra: per questo oggi festeggiamo tutti. Auguri di cuore!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "cognato",
+   "tags": "",
+   "testo": "Auguri {nome}! Che quest'anno ti porti serenità in casa, soddisfazioni nel lavoro e qualche viaggio di quelli che si ricordano per sempre.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "cognato",
+   "tags": "",
+   "testo": "{nome}, tanti auguri! Alle cene di famiglia sei la garanzia che non ci si annoia mai: che il tuo compleanno sia allegro come sai rendere le nostre serate.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "suocero",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Grazie per l'accoglienza di sempre e per tutto quello che ci hai insegnato senza farlo pesare. Che sia un anno sereno, in salute e in compagnia.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "suocero",
+   "tags": "",
+   "testo": "Auguri {nome}! La tua casa è da sempre un porto sicuro per tutti noi: oggi siamo noi a portarti il nostro affetto, con un abbraccio grande.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "genero",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Da quando sei in famiglia c'è una persona in più da cui imparare: che quest'anno ti porti tutto il bene che meriti.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "genero",
+   "tags": "",
+   "testo": "Auguri {nome}! Ti auguro un anno pieno di progetti che diventano realtà e di serate tranquille con le persone che ami. Con affetto sincero.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "Buon onomastico {nome}! Oggi il tuo nome suona più allegro del solito: è il giorno giusto per ricordarti quanto conta la tua amicizia. Auguri!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "Auguri {nome}! Un nome si porta per tutta la vita: tu porti il tuo con una simpatia che lo rende speciale. Buon onomastico!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "Buon onomastico {nome}! Festeggiare il santo è una scusa bellissima per dirsi che ci si vuole bene anche nei giorni normali: io me la prendo volentieri.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "amico",
+   "tags": "",
+   "testo": "{nome}, auguri per il tuo onomastico! Che il tuo santo ti protegga dalle code, dalle riunioni inutili e dai lunedì storti.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "amico",
+   "tags": "cit",
+   "testo": "Buon onomastico {nome}! Shakespeare si chiedeva che cosa ci sia in un nome: nel tuo, per me, c'è un'amicizia che dura da anni. Auguri di cuore.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "Buon onomastico {nome}! Il nome te l'hanno dato mamma e papà, ma il modo in cui lo porti è tutto merito tuo. Auguri!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "Auguri {nome}! Oggi è il tuo santo e ne approfitto per dirti una cosa che non ti dico abbastanza: sono fortunato ad averti accanto.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "fratello",
+   "tags": "",
+   "testo": "{nome}, buon onomastico! Che questa giornata ti porti una telefonata inattesa, un dolce buono e un po' di tempo tutto per te.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "parenti",
+   "tags": "",
+   "testo": "Buon onomastico {nome}! In famiglia ci si festeggia per ogni occasione e il tuo nome è un'ottima occasione: auguri di cuore da tutti noi.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "parenti",
+   "tags": "",
+   "testo": "Auguri {nome}! Che il tuo santo ti accompagni con discrezione e generosità, come fai tu con chi ti sta intorno. Buon onomastico!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "parenti",
+   "tags": "",
+   "testo": "{nome}, buon onomastico! Un pensiero affettuoso per dirti che, anche quando siamo lontani, sei sempre presente nelle nostre chiacchiere di famiglia.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "parenti",
+   "tags": "",
+   "testo": "Buon onomastico {nome}! Ti auguro una giornata leggera, piena di messaggi affettuosi e di piccole gentilezze: te le meriti tutte.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "parenti",
+   "tags": "cit",
+   "testo": "Auguri di buon onomastico {nome}! Orazio scriveva che chi ha cominciato è già a metà dell'opera: che i progetti che hai in mente comincino oggi, sotto lo sguardo del tuo santo.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaAmici",
+   "tags": "",
+   "testo": "{nome}, buon anniversario a voi due! Siete la prova che l'amore vero ha bisogno di ironia, pazienza e tante cene insieme. Auguri di cuore.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaAmici",
+   "tags": "",
+   "testo": "Auguri {nome}! Un altro anno insieme è un piccolo capolavoro fatto di giorni normali: festeggiatelo come merita, con calma e con chi vi vuole bene.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaAmici",
+   "tags": "con,cit",
+   "testo": "Buon anniversario {nome} e {con}! Catullo chiedeva mille baci e poi altri cento: a voi auguro mille giorni sereni e poi altri cento ancora.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaAmici",
+   "tags": "",
+   "testo": "{nome}, auguri per il vostro anniversario! Che il vostro legame continui a crescere come le cose buone: piano, con cura e col sorriso.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaFratelli",
+   "tags": "",
+   "testo": "Buon anniversario {nome}! Vedervi insieme dopo tutti questi anni è una gioia per tutta la famiglia. Auguri a voi due, con tutto il cuore.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaFratelli",
+   "tags": "con",
+   "testo": "Auguri {nome} e {con}! La vostra casa è un posto dove si sta bene: è il regalo più bello che vi siete fatti. Buon anniversario!",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaFratelli",
+   "tags": "",
+   "testo": "{nome}, buon anniversario! Che il vostro amore resti la vostra casa più bella, anche nei giorni di pioggia. Un abbraccio a tutti e due.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppiaFratelli",
+   "tags": "",
+   "testo": "Buon anniversario {nome}! Il tempo passa per tutti, ma voi due avete trovato il modo di farlo passare bene. Auguri, e che sia ancora lunga.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppia",
+   "tags": "",
+   "testo": "Buon anniversario {nome}! Un traguardo così si festeggia con gratitudine per la strada fatta e con curiosità per quella che verrà. Auguri a voi due.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppia",
+   "tags": "",
+   "testo": "Auguri {nome}! Che il vostro anniversario sia una giornata semplice e bellissima, come le cose che durano davvero.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppia",
+   "tags": "",
+   "testo": "{nome}, tanti auguri per il vostro anniversario! Siete un esempio di pazienza e di complicità: che gli anni che verranno siano ancora più sereni.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "coppia",
+   "tags": "con,cit",
+   "testo": "Buon anniversario {nome} e {con}! Dante chiude la Commedia con l'amore che muove il sole e le altre stelle: a voi auguro che continui a muovere le vostre giornate.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "moglie",
+   "tags": "",
+   "testo": "Buon compleanno amore mio. Ogni anno con te è il mio anno preferito: grazie per la pazienza, le risate e la casa che sai rendere viva.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "moglie",
+   "tags": "",
+   "testo": "Auguri {nome}! Tanti anni insieme e ancora mi fai ridere come il primo giorno: è il regalo più bello che la vita mi abbia fatto. Buon compleanno, amore mio.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "figli",
+   "tags": "",
+   "testo": "Buon compleanno {nome}! Vederti diventare la persona che sei è la soddisfazione più grande della mia vita. Segui sempre la tua strada: io faccio il tifo da qui.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "figli",
+   "tags": "",
+   "testo": "Auguri {nome}! Non smettere mai di stupirti e di stupire: hai tutto quello che serve per arrivare dove vuoi. Con l'orgoglio di tuo padre.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "figli",
+   "tags": "",
+   "testo": "{nome}, buon compleanno! Ogni anno sei più grande e io ogni anno più fiero di te. Goditi questa giornata fino in fondo: te la sei meritata.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "mamma",
+   "tags": "",
+   "testo": "Buon compleanno mamma! Tutto quello che di buono so fare l'ho imparato guardando te. Oggi ti festeggio con tutto il cuore.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "B",
+   "gruppo": "papa",
+   "tags": "",
+   "testo": "Buon compleanno papà! Mi hai insegnato il lavoro, la pazienza e il valore di una stretta di mano: oggi tocca a me dirti grazie.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "figli",
+   "tags": "",
+   "testo": "Buon onomastico {nome}! Quando ti abbiamo scelto questo nome speravamo che ti portasse fortuna: vedo che hai fatto molto di più, l'hai reso tuo.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "O",
+   "gruppo": "figli",
+   "tags": "",
+   "testo": "Auguri {nome}! Che il tuo santo ti accompagni in ogni strada che sceglierai. Buon onomastico, con l'affetto di sempre.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "nostro",
+   "tags": "",
+   "testo": "Buon anniversario amore mio. Ne abbiamo passate tante e le rifarei tutte, una per una, purché sia con te.",
+   "data": "2026-12-13"
+  },
+  {
+   "ev": "A",
+   "gruppo": "nostro",
+   "tags": "",
+   "testo": "Auguri a noi! Un altro anno insieme, fatto di giorni normali che con te diventano speciali. Grazie di essere la mia casa.",
+   "data": "2026-12-13"
+  }
+ ]
 }
