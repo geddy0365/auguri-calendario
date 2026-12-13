@@ -28,6 +28,11 @@ Un solo file, `auguri.json`:
 - `testo`: da 20 a 600 caratteri, con `{nome}` (obbligatorio, tranne che per moglie, mamma, papà, figli e «nostro»), `{anni}`, `{santo}`, `{con}`, `{nozze}` (solo col tag giusto) e `{a|b}` per il maschile e il femminile. Niente link, indirizzi o simboli `< > @ \`.
 - `data`: il giorno in cui il testo è arrivato. Nelle due settimane dopo, l'app lo segna come 🆕 NUOVO DELLA SETTIMANA.
 
+## Controllo
+
+- `controlla.py` controlla l'archivio con le stesse regole dell'app (`python3 controlla.py`; con `--ripara --oggi AAAA-MM-GG` toglie gli scartati e i doppioni e riscrive il file).
+- `gia_in_app.txt` contiene solo le impronte (SHA-256) dei messaggi che l'app ha già, per non ripeterli: i testi dell'app qui non ci sono.
+
 ## Chi scrive e chi legge
 
 - **Scrive**: Claude, una volta a settimana (il lunedì, prima dell'alba), solo testi nuovi già controllati: mai uguali a quelli dell'app né a quelli già qui, nessun nome vero, al massimo 3000 testi in tutto.
